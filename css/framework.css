@@ -1,0 +1,193 @@
+/* start box */
+.d-flex{
+    display: flex;
+}
+.flex-1{
+    flex: 1;
+}
+.flex-grow-1{
+    flex-grow: 1;
+}
+.flex-grow-2{
+    flex-grow: 2;
+}
+.flex-wrap{
+    flex-wrap: wrap;
+}
+.align-center{
+    align-items: center;
+}
+.align-end{
+    align-items: end;
+}
+.space-bt{
+    justify-content: space-between;
+}
+.d-grid{
+    display: grid;
+}
+.gap-20{
+    gap: 20px;
+}
+/* End box */
+/* size */
+.w-full{
+    width: 100%;
+}
+.w-300{
+    width: 300px;
+}
+.minw-250{
+    min-width: 250px;
+}
+.minw-300{
+    min-width: 300px;
+}
+/* size */
+/* start padding + margin */
+.p-10{
+    padding: 10px;
+}
+.p-all-15{
+    padding: 15px;
+}
+.p-20{
+    padding: 20px;
+}
+.p-15{
+    padding: 15px 15px 15px 0;
+}
+.m-0{
+    margin:0
+}
+.m-20{
+    margin: 20px;
+}
+.mt-5{
+    margin-top: 5px;
+}
+.mt-10{
+    margin-top: 10px;
+}
+.mbb-10{
+    margin: 0 0 10px;
+}
+.mbb-15{
+    margin: 0 0 15px;
+}
+.mbb-20{
+    margin: 0 0 20px;
+}
+.mbb-30{
+    margin: 0 0 30px;
+}
+.mb-0{
+    margin: 0;
+}
+.mb-22{
+    margin: 0 0 22px;
+}
+.mb-10{
+    margin-bottom: 10px;
+}
+.mb-5{
+    margin-bottom: 5px;
+}
+.mb-25{
+    margin-bottom: 25px;
+}
+.mt-0{
+    margin-top: 0;
+}
+.b-radius-10{
+    border-radius: 10px;
+}
+.b-radius-6{
+    border-radius: 6px;
+}
+.b-color{
+    border-color: #ccc;
+}
+.br-blue{
+border-right: 2px solid #0075ff;
+}
+.br-green{
+border-right: 2px solid #22c55e;
+}
+.br-orange{
+border-right: 2px solid #f59e0b;
+}
+.br-red{
+border-right: 2px solid #f44336;
+}
+.rad-6{
+    border-radius: 6px;
+}
+/* End padding + margin */
+/* start color */
+.bg-white{
+    background-color: white;
+}
+.c-black{
+    color: black;
+}
+.c-orange{
+    color:#f59e0b;
+}
+.c-blue{
+    color: #0075ff;
+}
+.c-green{
+    color:#22c55e;
+}
+.c-red{
+    color:#f44336;
+}
+.c-777{
+    color: #777;
+}
+.c-888{
+    color: #888;
+}
+.c-white{
+    color: white;
+}
+.bg-orange{
+    background-color:#f59e0b;
+}
+.bg-blue{
+    background-color: #0075ff;
+}
+.bg-green{
+    background-color:#22c55e;
+}
+.bg-red{
+    background-color:#f44336;
+}
+.bg-white{
+    background-color: white;
+}
+/* End color */
+/* start position */
+.p-relative{
+    position: relative;
+}
+
+/* End position */
+/* start font */
+.txt-c{
+    text-align: center;
+}
+.fs-13{
+    font-size: 13px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-15{
+    font-size: 15px;
+}
+.Lh-1{
+    line-height: 1.6;
+}
+/* End font */
