@@ -15,3 +15,5 @@ Modern Responsive Admin Panel / Dashboard UI.
 - Projects Table
 - Quick Draft
 - Social Media Stats
+
+- live Demo : admin-dashboard-template-kappa-one.vercel.app
